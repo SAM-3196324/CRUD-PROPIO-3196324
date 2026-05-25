@@ -1,0 +1,118 @@
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\Consultorio-3196324.dll.config
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\Consultorio-3196324.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\Consultorio-3196324.pdb
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\csc.exe
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\csc.exe.config
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\csc.rsp
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\csi.exe
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\csi.exe.config
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\csi.rsp
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.AppContext.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Console.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.IO.Compression.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Net.Http.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.ValueTuple.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\vbc.exe
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\vbc.exe.config
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\vbc.rsp
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\VBCSCompiler.exe
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\obj\Debug\Consultorio-3196324.csproj.AssemblyReference.cache
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\obj\Debug\Consultorio-3196324.csproj.CoreCompileInputs.cache
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\obj\Debug\Consulto.73BB4ECC.Up2Date
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\obj\Debug\Consultorio-3196324.dll
+C:\Users\Alvaro Rivas\Desktop\Consultorio-3196324\Consultorio-3196324\obj\Debug\Consultorio-3196324.pdb
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\Consultorio-3196324.dll.config
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\Consultorio-3196324.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\Consultorio-3196324.pdb
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\csc.exe
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\csc.exe.config
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\csc.rsp
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\csi.exe
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\csi.exe.config
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\csi.rsp
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.Managed.Core.targets
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\Microsoft.Win32.Primitives.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.AppContext.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Collections.Immutable.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Console.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Globalization.Calendars.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.IO.Compression.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.IO.Compression.ZipFile.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.IO.FileSystem.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Net.Http.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Net.Sockets.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Reflection.Metadata.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Threading.Tasks.Extensions.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.ValueTuple.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Xml.XmlDocument.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Xml.XPath.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\vbc.exe
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\vbc.exe.config
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\vbc.rsp
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\VBCSCompiler.exe
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\roslyn\VBCSCompiler.exe.config
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\obj\Debug\Consultorio-3196324.csproj.AssemblyReference.cache
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\obj\Debug\Consultorio-3196324.csproj.CoreCompileInputs.cache
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\obj\Debug\Consulto.73BB4ECC.Up2Date
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\obj\Debug\Consultorio-3196324.dll
+E:\3DS\PROF ARCI\PRACTICA 6\Consultorio-3196324\Consultorio-3196324\obj\Debug\Consultorio-3196324.pdb
